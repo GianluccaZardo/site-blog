@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posting Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="container">
+      <h1>Crie seu Post</h1>
+      <form id="form-post">
+        <input type="text" id="titulo" placeholder="Digite o título do post" required>
+        <textarea id="conteudo" placeholder="Escreva seu conteúdo aqui..." rows="5" required></textarea>
+        <button type="submit">Publicar</button>
+      </form>
+    </section>
+
+    <section class="postagem">
+      <h2>Post publicado:</h2>
+      <article>
+        <h3 id="renderizador-titulo"></h3>
+        <p id="renderizador-conteudo"></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
